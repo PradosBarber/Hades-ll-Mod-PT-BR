@@ -1,0 +1,38 @@
+HADES II — INICIALIZADOR DE MODS PERSONALIZADOS DO XIAOYU
+Instruções de uso — versão 1.8.2
+
+1. INSTALAÇÃO E PRIMEIROS PASSOS
+Extraia a pasta completa “HadesModLauncher” para a pasta raiz do jogo, onde está Hades2.exe. Mantenha a estrutura de pastas. Não misture os arquivos com a pasta Content e não execute o programa diretamente de dentro do ZIP.
+
+2. USO DIÁRIO
+1) Abra o inicializador.
+2) Alterne entre as quatro categorias na lateral e ajuste as opções ou valores.
+3) Com o jogo fechado, clique em “Aplicar e iniciar o jogo”.
+4) Com o jogo aberto, volte ao inicializador e altere as opções; a sincronização ocorre em cerca de 1–2 segundos. As bênçãos passam a valer na próxima recompensa.
+5) Ao abrir o inicializador, os valores retornam ao padrão. Salve combinações frequentes na biblioteca de planos (até 5).
+6) Para restaurar o jogo original, feche o jogo e clique em “Restaurar arquivos originais”. O primeiro uso cria uma cópia de segurança dos scripts originais em backups\vanilla.
+7) O controle é feito pelo inicializador; os atalhos internos do jogo foram removidos para evitar conflitos.
+
+3. PREDEFINIÇÕES RÁPIDAS
+• Predefinição leve: recursos ×3, compras grátis, reescolhas ilimitadas, martelos reescolhíveis e +3000 de ouro; atributos de combate permanecem originais.
+• Predefinição divertida: dano ×5, velocidade de ataque ×2, movimento ×1,5, 5 opções de bênção, críticos garantidos, compras grátis e reescolhas ilimitadas.
+• Padrão inicial: restaura os valores originais e desativa as opções de bênçãos.
+
+4. RECURSOS
+Combate e sobrevivência: multiplicadores de dano, ataque e movimento; velocidade do jogo; nível e quantidade de bênçãos; martelos iniciais; invencibilidade, magia ilimitada e chance de crítico. Também há controles para dano, vida e velocidade dos inimigos.
+Bênçãos e deuses: ajuste da quantidade de opções, prioridade para bênçãos não obtidas e duplas, preenchimento de opções, seleção de um deus e bloqueio de deuses. É possível definir até cinco bênçãos desejadas pela lista numerada.
+Recursos e reescolhas: multiplicador de recursos, ouro adicional, compras grátis, dados extras, reescolhas ilimitadas e martelos reescolhíveis. Há opções de acampamento, cultivo instantâneo, pedidos instantâneos e pesca automática.
+Detalhes dos recursos: permite consultar e definir quantidades individuais no inventário. Digitar zero zera o recurso. Itens não alterados permanecem intactos.
+
+5. AVISOS IMPORTANTES
+“Desbloquear tudo” altera permanentemente o progresso e não pode ser revertido pelo inicializador. Faça backup do seu save antes de usar.
+A definição de quantidades na página “Detalhes dos recursos” não é afetada pelo multiplicador geral; futuras coletas ainda usam o multiplicador.
+
+6. PERGUNTAS FREQUENTES
+Se o jogo estiver fechado, use “Aplicar e iniciar o jogo”. Se já estiver aberto, as mudanças são sincronizadas automaticamente.
+Recursos “+N” são concedidos durante a partida, não na tela de título. Para concedê-los novamente, reduza o valor e depois aumente-o.
+Se uma atualização grande do jogo causar incompatibilidade, verifique a integridade dos arquivos pela Steam e aplique o MOD novamente.
+Para voltar à versão original, feche o jogo e use “Restaurar arquivos originais”. Se não houver backup local, use Steam → Hades II → Propriedades → Arquivos instalados → Verificar integridade dos arquivos.
+
+NOTA SOBRE A TRADUÇÃO
+Esta edição traduz os rótulos principais e textos curtos da interface C#. O arquivo de bênçãos (data/wishlist.txt), os comentários técnicos dos scripts Lua e alguns textos explicativos longos ainda permanecem no idioma original; eles foram preservados para não alterar dados nem lógica do MOD.
