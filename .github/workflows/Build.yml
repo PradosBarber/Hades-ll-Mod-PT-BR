@@ -1,0 +1,28 @@
+name: build
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build launcher with built-in csc.exe
+        shell: powershell
+        run: |
+          New-Item -ItemType Directory -Path build -Force | Out-Null
+          & "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:winexe /optimize+ /platform:x64 /win32icon:src\app.ico /out:build\launcher.exe /r:System.dll /r:System.Windows.Forms.dll /r:System.Drawing.dll src\Launcher.cs
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Compile and run headless self-test (148 items)
+        shell: powershell
+        run: |
+          $stage = Join-Path $env:RUNNER_TEMP "selftest_stage"
+          New-Item -ItemType Directory -Path $stage -Force | Out-Null
+          Copy-Item -Path "data" -Destination (Join-Path $stage "data") -Recurse
+          & "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:exe /optimize+ /platform:x64 /main:HadesIIModLauncher.SelfTest /out:$stage\selftest.exe /r:System.dll /r:System.Windows.Forms.dll /r:System.Drawing.dll src\Launcher.cs dev\selftest.cs
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          & (Join-Path $stage "selftest.exe") $stage
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
