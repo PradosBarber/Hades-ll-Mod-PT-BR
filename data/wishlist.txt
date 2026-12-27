@@ -1,131 +1,131 @@
-1|ZeusManaBoltBoon|叱咤风云|Zeus|每当你使用法力时，随机一个邻近敌人会受到天雷轰击。
-2|BoltRetaliateBoon|神圣复仇|Zeus|受到伤害后以天雷还击，且有 50% 概率额外还击一次。
-3|CastAnywhereBoon|闪电标枪|Zeus|长按基础法阵瞄准并选择法阵出现的区域。区域内的敌人将受到天雷轰击。
-4|FocusLightningBoon|静电震颤|Zeus|你的武器会射出连环闪电，可以弹射 3 次，但需要蓄锐 50法力。
-5|DoubleBoltBoon|双重雷击|Zeus|天雷效果有概率轰击 2 次。
-6|EchoExpirationBoon|电光石火|Zeus|你的 Ω 招式的伤害会立刻触发霹雳，且使其造成更高伤害。
-7|LightningDebuffGeneratorBoon|电流过载|Zeus|你的连环闪电效果造成更高伤害，且可以额外弹射 3 次。
-8|ElementalDamageFloorBoon|霹雳如雷|Zeus|如果你至少拥有 5 个风元素，你每次造成的伤害均不会低于下限。
-9|SpawnKillBoon|五雷轰顶|Zeus|大部分敌人首次受到你的伤害时，有概率直接被消灭。
-10|SuperSacrificeBoonZeus|弃后保王|Zeus|放弃你所有的Hera祝福。每放弃一个，便提升你所有Zeus祝福的等级。
-11|LightningVulnerabilityBoon|湍流激电|Zeus|你的天雷和连环闪电对受激荡影响的敌人造成更高伤害。
-12|RootStrikeBoon|冰雹风暴|Zeus|你的冰封效果还会召来天雷，反复轰击无法行动的敌人。
-13|ApolloSecondStageCastBoon|辉耀天灾|Zeus|你可以向你的 Ω 法阵额外引导 +30法力，令敌人反复受到天雷轰击。
-14|SprintEchoBoon|浪漫火花|Zeus|如果你冲刺撞向受霹雳影响的敌人，其效果会立即触发，且伤害更高。
-15|EchoBurnBoon|天雷地火|Zeus|你的霹雳效果在造成伤害时还会施加灼烧。
-16|ReboundingSparkBoon|电流主宰|Zeus|你的连环闪电可以借助你自己弹射，且每次弹射后造成更高伤害。
-17|AutoRevengeBoon|赶尽杀绝|Zeus|施加创伤时还可以施加你所有的“受到伤害后”效果。
-18|EncounterStartOffenseBuffBoon|汪洋之力|Poseidon|在每场遭遇战开始时，你的攻击与特技更为强力，持续 10 秒。
-19|RoomRewardBonusBoon|沉没宝藏|Poseidon|所有次要收获和Ouro奖励收益更高。立即获得Ouro、生命恢复和 Ossos。
-20|FocusDamageShaveBoon|风口浪尖|Poseidon|周围的敌人开始攻击时会被强力的海浪击中，但你需要蓄锐 30法力。
-21|DoubleRewardBoon|映影成双|Poseidon|每当你领取不是祝福、狄德勒斯之锤或稀有资源的奖励时，有概率出现一份复制。
-22|PoseidonStatusBoon|落花流水|Poseidon|来自Poseidon的海浪效果还会对敌人施加激荡，而且激荡造成的伤害更高。
-23|PoseidonExCastBoon|泉涌而出|Poseidon|你的 Ω 法阵具有额外威力，且会击退敌人。
-24|OmegaPoseidonProjectileBoon|翻江倒海|Poseidon|你的 Ω 招式还会向前发射一道水波，造成伤害并击退敌人，但消耗 +5法力。
-25|ElementalHealthBoon|纳川如海|Poseidon|你每有一个水元素， 获得生命上限。
-26|AmplifyConeBoon|巨浪滔天|Poseidon|来自Poseidon的海浪效果更大，且对区域守卫造成更高伤害。
-27|MoneyDamageBoon|涟漪效应|Poseidon|来自泾渭分明和翻江倒海的效果有概率生效 2 次。
-28|GoodStuffBoon|自然选择|Poseidon|立即获得一定数量的等级，在最左一列的所有祝福上平均分配。
-29|PoseidonSplashSprintBoon|海滩飞球|Poseidon|你的奔跑会在身后形成一个水球，在你停下后向前发射。
-30|AllCloseBoon|度假胜地|Poseidon|附近的敌人对你造成的伤害降低。阿弗洛狄忒的祝福会将所有敌人视为在附近。
-31|SteamBoon|灼人蒸汽|Poseidon|激荡的敌人受到你来自Héstia的火焰伤害时，将会被蒸汽笼罩。
-32|MassiveCastBoon|震天动地|Poseidon|所有具有冷却时间的祝福效果都会更快就绪。
-33|DoubleSplashBoon|血海深仇|Poseidon|来自Poseidon的海浪效果有概率命中 2 次（还会染上冥河的颜色）。
-34|CastNovaBoon|极地之风|Deméter|你的法阵同时还会在目标区域周围创造一道旋风。
-35|PlantHealthBoon|生机盎然|Deméter|每当你在地点中采集资源时，恢复一些生命。立即获得 1Semente misteriosa。
-36|BoonGrowthBoon|茁壮成长|Deméter|每完成一定数量的遭遇战，你拥有的一个随机祝福提升稀有度。
-37|ReserveManaHitShieldBoon|冰雪女王|Deméter|在每个地点中，获得可以抵消 1 次伤害的护盾，但需要蓄锐法力。
-38|SlowExAttackBoon|斩草除根|Deméter|你的 Ω 攻击造成更高伤害，但消耗 +10法力。
-39|CastAttachBoon|严阵以待|Deméter|你的 Ω 法阵会造成额外伤害，且如果你身处法阵中，该额外伤害翻倍。
-40|RootDurationBoon|冰冷贮藏|Deméter|你的冰封效果持续时间更长。
-41|ElementalDamageCapBoon|冷峻如霜|Deméter|如果你至少拥有 6 个水元素，每当你将要受到至少 20 伤害时，降低该伤害。
-42|InstantRootKill|严冬收割|Deméter|受冰封影响的敌人在 10%生命时碎裂而死，并造成范围伤害。
-43|KeepsakeLevelBoon|家传珍宝|Deméter|今夜，你的信物更加强力（如果可能）。
-44|StormSpawnBoon|热带气旋|Deméter|当你站在旋风中时，每 0.3 秒向随机方向发射一道风刃。
-45|MaxHealthDamageBoon|大饱口福|Deméter|你的生命上限越高，武器伤害就越高。
-46|BurnConsumeBoon|蚀骨冰焰|Deméter|每当你对一个具有灼烧的敌人施加冰封时，将灼烧转化为立即生效的伤害。
-47|ClearRootBoon|碎冰重击|Deméter|来自Hefesto的轰击效果对受到冰封影响的敌人造成更高伤害。
-48|SelfCastBoon|肃杀之阵|Deméter|你的 Ω 法阵更为强力，且会从你引导时开始一直跟随你移动。
-49|ApolloRetaliateBoon|耀眼惩戒|Apolo|受到伤害后自动对附近的所有敌人造成伤害并施加目眩。
-50|PerfectDamageBonusBoon|完美无瑕|Apolo|你造成更高伤害，直到你受击为止。如果你 15 秒未受伤，重新激活此效果。
-51|BlindChanceBoon|应接不暇|Apolo|你的攻击有概率施加目眩。
-52|ApolloBlindBoon|如芒在背|Apolo|受目眩影响的敌人被背刺时伤害提高。
-53|ApolloExCastBoon|夺目闪光|Apolo|你的 Ω 法阵消散后，在该区域频繁造成伤害，持续 2 秒。
-54|ApolloCastAreaBoon|超级新星|Apolo|你的法阵不断扩大，直到消散为止。
-55|DoubleStrikeChanceBoon|梅开二度|Apolo|你的基础攻击有概率命中 2 次。
-56|ElementalRallyBoon|赤诚如火|Apolo|如果你至少拥有 3 个火元素，每当你受到伤害时，逐渐恢复一些生命。
-57|DoubleExManaBoon|才华横溢|Apolo|你的 Ω 攻击和 Ω 特技会生效 2 次，但耗费更多法力。
-58|RaiseDeadBoon|弃暗投明|Apolo|在每场遭遇战中，你所击杀的第一个敌人会复活为你而战。
-59|ManaBurstCountBoon|阳光心态|Apolo|每当你创造心动飞弹时，创造的数量增多。
-60|CoverRegenerationBoon|暖风拂面|Apolo|每当你的闪避或目眩效果导致敌人失手时，恢复一些生命。
-61|BlindClearBoon|醒脑重锤|Apolo|来自Hefesto的轰击效果会清除目眩效果，并在清除时造成更高伤害。
-62|DoubleSwordBoon|剑芒如雨|Apolo|来自Ares的下落利剑会额外落下 1 次，且在更大范围内造成伤害。
-63|HighHealthOffenseBoon|任性妄为|Afrodite|你造成更高伤害。当你的生命值不低于 80%生命时，此效果翻倍。
-64|HealthRewardBonusBoon|心旷神怡|Afrodite|你的生命上限和 法力上限获得加成（今夜获得的提升均会受此影响）。
-65|DoorHealToFullBoon|心满意足|Afrodite|每当你离开地点时，如果你的生命没有过低，恢复 100%生命。
-66|WeakPotencyBoon|心旌荡漾|Afrodite|你的虚弱效果更加强力。
-67|WeakVulnerabilityBoon|拜倒裙下|Afrodite|受虚弱影响的敌人会受到更高的伤害。
-68|ManaBurstBoon|绝情碎心|Afrodite|每当你使用 40法力，创造一发心动飞弹。
-69|FocusRawDamageBoon|如坠爱河|Afrodite|你的攻击获得额外威力，但需要蓄锐 20法力。
-70|ElementalDodgeBoon|轻盈如风|Afrodite|你每有一个风元素，获得闪避概率。
-71|RandomStatusBoon|六神无主|Afrodite|每当你施加虚弱时，还会随机施加其他奥林匹斯神的诅咒。
-72|CharmCrowdBoon|神魂颠倒|Afrodite|只要遭遇战中有多个敌人，自动对其中 1 个施加魅惑。
-73|BurnRefreshBoon|燃烧欲望|Afrodite|灼烧效果对虚弱的敌人造成伤害时存量不会减少。
-74|SlamManaBurstBoon|心之律动|Afrodite|来自Hefesto的轰击效果还会创造一发心动飞弹。
-75|BloodManaBurstBoon|血肉之欢|Afrodite|每当你收集血滴时，有概率创造一发心动飞弹。
-76|MassiveDamageBoon|剧烈喷发|Hefesto|来自Hefesto的轰击效果造成更高伤害，而且范围增加 50%。
-77|AntiArmorBoon|熔甲之触|Hefesto|你的攻击和特技对护甲造成更高伤害。
-78|HeavyArmorBoon|重型金属|Hefesto|你的武器会造成额外伤害，伤害值等于 20%护甲。立即获得一些护甲。
-79|ArmorBoon|信心之盾|Hefesto|在每个地点中，获得临时护甲，但需要蓄锐 30法力。
-80|EncounterStartDefenseBuffBoon|安保系统|Hefesto|在每场遭遇战开始时，获得持续 7 秒的护甲。
-81|ManaToHealthBoon|秘法健壮|Hefesto|基于你的法力上限获得额外生命上限。
-82|MassiveKnockupBoon|熔岩喷涌|Hefesto|来自Hefesto的轰击效果同时对敌人施加熔炼。
-83|ElementalDamageBoon|铿锵如铁|Hefesto|你每有一个土元素，基础攻击和基础特技就会造成更高伤害。
-84|WeaponUpgradeBoon|尊享服务|Hefesto|你的暗夜武器的形态变得更加强大。
-85|ManaShieldBoon|刚强勇毅|Hefesto|自动花费法力抵御任意伤害，至多抵御每次伤害的 30%。
-86|DoubleMassiveAttackBoon|趁热打铁|Hefesto|如果你在Hefesto的轰击效果刚刚重新就绪时立即使用，轰击效果会触发 2 次。
-87|RapidSwordBoon|盖棺封钉|Hefesto|来自Ares的下落利剑会立刻落下，且造成更高伤害。
-88|DamageShareRetaliateBoon|人丁兴旺|Hera|每有一位奥林匹斯神的祝福加持，来自他们的特殊效果伤害就会更加强力。
-89|LinkedDeathDamageBoon|生死与共|Hera|每当受株连影响的敌人死亡时，对所有其他受株连影响的敌人造成伤害。
-90|BoonDecayBoon|新婚燕尔|Hera|令你的 1 个随机祝福的稀有度变为英雄，并使其获得等级。
-91|DamageSharePotencyBoon|全族遭殃|Hera|你的株连效果造成更高伤害，且持续时间 +5 秒。
-92|SpawnCastDamageBoon|来者有份|Hera|你的法阵对所有进入遭遇战中的敌人造成伤害，无论他们身在何处。
-93|CommonGlobalDamageBoon|出尘脱俗|Hera|如果你没有其他普通稀有度的祝福，造成更高伤害。
-94|OmegaHeraProjectileBoon|泾渭分明|Hera|你的 Ω 招式还会创造一条裂隙，对一条线上的敌人造成伤害，但会消耗 +15法力。
-95|ElementalRarityUpgradeBoon|傲然如后|Hera|如果你拥有4种元素各 2 个，所有普通祝福的稀有度将会提升。
-96|AllElementalBoon|合家团圆|Hera|获得土水风火元素，且每种元素类别获得 1 个赋能祝福。
-97|SuperSacrificeBoonHera|弃王保后|Hera|放弃你所有的Zeus祝福。每放弃一个，便提升你所有Hera祝福的等级。
-98|ManaRestoreDamageBoon|炽烈光环|Hera|每当你在遭遇战中恢复法力时，对所有受株连影响的敌人造成伤害。
-99|BloodRetentionBoon|一脉相承|Hera|每当你离开一个地点时，保留部分血滴增益。
-100|OmegaZeroBurnBoon|一点就着|Héstia|每当你首次对某个敌人施加灼烧时，施加的量增加。
-101|CastProjectileBoon|燃焰焦炭|Héstia|长按法阵以瞄准并射出火球；火球接触时爆炸，在爆炸处形成法阵。
-102|FireballManaSpecialBoon|掠火流星|Héstia|你的 Ω 特技额外发射一个火球，但消耗 +10法力。
-103|BurnExplodeBoon|大火爆炒|Héstia|敌人死亡时会产生爆炸，对周围敌人造成伤害。
-104|BurnArmorBoon|烫手山芋|Héstia|你获得一定的闪避率；对于受灼烧影响的敌人，此能力效果翻倍。
-105|BurnStackBoon|五内俱焚|Héstia|你的灼烧效果造成伤害更快。
-106|AloneDamageBoon|风烛忽灭|Héstia|你对附近没有同伙的敌人造成更高伤害。
-107|ElementalBaseDamageBoon|盛怒如焚|Héstia|你每有一个火元素，攻击和特技就会获得威力。
-108|BurnSprintBoon|辟火秘阵|Héstia|你的法阵会摧毁许多敌人的远程攻击，且对发起攻击者施加灼烧。
-109|FireballRendBoon|四度烧伤|Héstia|来自Héstia的火球可以施加创伤，且具有更高的威力。
-110|AresExCastBoon|绞肉机器|Ares|你的 Ω 法阵同时还会在目标区域创造一道剑刃旋风。
-111|RendBloodDropBoon|血染沙场|Ares|每当你施加创伤或是拾取血滴时，在附近一个敌人头顶创造一柄下落的利剑。
-112|AresStatusDoubleDamageBoon|重创一击|Ares|受到创伤影响的敌人受击时可能承受 200% 伤害。
-113|BloodDropRevengeBoon|剖心置腹|Ares|每当你受到伤害或敌人死亡后，溅出血滴，有概率触发两次。
-114|MissingHealthCritBoon|玉石俱焚|Ares|获得造成 200% 伤害的概率；当前缺失的生命越多，此概率越高。
-115|LowHealthLifestealBoon|浴血奋战|Ares|生命值低于 40生命时，攻击和特技会恢复生命。
-116|OmegaDelayedDamageBoon|倒悬之剑|Ares|你的 Ω 招式还会在每个击中的敌人上方生成一柄下落的利剑，但消耗 +5法力。
-117|ElementalOlympianDamageBoon|完备如璧|Ares|如果你至少拥有 8 个土元素，任何来自奥林匹斯神的特殊效果伤害都会更加强力。
-118|DoubleBloodDropBoon|血腥品味|Ares|你施加的创伤具有更高威力，且溅出的血滴会自动被你吸引。
-119|HermesWeaponBoon|灵动身手|赫尔墨斯|你的基础攻击、基础特技和基础法阵速度更快。
-120|HermesSpecialBoon|灵动心念|赫尔墨斯|你的 Ω 招式速度更快。
-121|HermesCastDiscountBoon|先登陷阵|赫尔墨斯|你引导 Ω法阵的速度更快，且你的法阵造成伤害更快，消散得也更快。
-122|SprintShieldBoon|长驱直入|赫尔墨斯|你的奔跑速度加快 15%，且会为你提供一层屏障，可以抵御一次或数次伤害。
-123|SorcerySpeedBoon|凌波微步|赫尔墨斯|你可以更频繁地冲刺。
-124|DodgeChanceBoon|走为上计|赫尔墨斯|根据你拥有的祝福数量，提升闪避概率和移动速度。
-125|SlowProjectileBoon|神出鬼没|赫尔墨斯|大多数敌人的远程攻击飞行速度减慢。
-126|MoneyMultiplierBoon|路有拾遗|赫尔墨斯|你获得的Ouro价值更高。立即获得 100Ouro（同样受此增益影响）！
-127|TimedKillBuffBoon|十步一人|赫尔墨斯|每当你杀死一个敌人后，在接下来的 45 秒中，你的武器造成更高伤害。
-128|RestockBoon|旅行特惠|赫尔墨斯|你在每个地点首次购买商品时，花费的Ouro降低，且购买后会立即补货。
-129|LuckyBoon|吉星高照|赫尔墨斯|你基于概率的效果触发概率更高（闪避和目眩除外）。
-130|ElementalUnifiedBoon|表里如一|赫尔墨斯|如果你拥有至少 8土、8水、8风或 8火，造成更高伤害。
-131|TimeStopLastStandBoon|消灾解难|赫尔墨斯|每当你受到伤害时，改为失去Ouro（耗尽后才会失去生命）。
+1|ZeusManaBoltBoon|Ira Celestial|Zeus|Sempre que você usar Magia, um inimigo próximo aleatório é atingido por um raio.
+2|BoltRetaliateBoon|Vingança Divina|Zeus|Ao sofrer dano, revide com um raio, com 50% de chance de revidar uma vez a mais.
+3|CastAnywhereBoon|Lança Relampejante|Zeus|Segure a Conjuração básica para mirar e escolher onde ela aparece. Os inimigos na área são atingidos por um raio.
+4|FocusLightningBoon|Choque Estático|Zeus|Sua arma dispara raios em cadeia que ricocheteiam 3 vezes, mas você precisa reservar 50 de Magia.
+5|DoubleBoltBoon|Raio Duplo|Zeus|Seus raios têm chance de atingir 2 vezes.
+6|EchoExpirationBoon|Faísca Instantânea|Zeus|O dano dos seus movimentos Ω ativa a Descarga imediatamente e faz com que ela cause mais dano.
+7|LightningDebuffGeneratorBoon|Sobrecarga|Zeus|Seus raios em cadeia causam mais dano e ricocheteiam mais 3 vezes.
+8|ElementalDamageFloorBoon|Estrondo do Trovão|Zeus|Se você tiver pelo menos 5 elementos de Ar, o dano que você causa nunca fica abaixo de um valor mínimo.
+9|SpawnKillBoon|Cinco Trovões|Zeus|A maioria dos inimigos tem chance de ser eliminada na primeira vez que sofrer seu dano.
+10|SuperSacrificeBoonZeus|Sacrificar a Rainha|Zeus|Abra mão de todas as suas bênçãos de Hera. Cada uma sacrificada aumenta o nível de todas as suas bênçãos de Zeus.
+11|LightningVulnerabilityBoon|Corrente Turbulenta|Zeus|Seus raios e raios em cadeia causam mais dano a inimigos Marejados.
+12|RootStrikeBoon|Tempestade de Granizo|Zeus|Seu Congelamento também invoca raios que atingem repetidamente os inimigos imobilizados.
+13|ApolloSecondStageCastBoon|Flagelo Radiante|Zeus|Você pode canalizar +30 de Magia na sua Conjuração Ω para que os inimigos sejam atingidos repetidamente por raios.
+14|SprintEchoBoon|Faísca Romântica|Zeus|Se você correr contra um inimigo sob Descarga, o efeito é ativado imediatamente e causa mais dano.
+15|EchoBurnBoon|Trovão e Fogo|Zeus|Sua Descarga também aplica Queimadura ao causar dano.
+16|ReboundingSparkBoon|Senhor da Corrente|Zeus|Seus raios em cadeia podem ricochetear em você e causam mais dano a cada ricochete.
+17|AutoRevengeBoon|Sem Escapatória|Zeus|Ao aplicar Ferida, você também pode aplicar todos os seus efeitos de "ao sofrer dano".
+18|EncounterStartOffenseBuffBoon|Força do Oceano|Poseidon|No início de cada combate, seu Ataque e seu Especial ficam mais fortes por 10 segundos.
+19|RoomRewardBonusBoon|Tesouro Afundado|Poseidon|Todas as recompensas menores e de Ouro rendem mais. Receba Ouro, cura e Ossos imediatamente.
+20|FocusDamageShaveBoon|Crista da Onda|Poseidon|Inimigos próximos são atingidos por uma onda poderosa ao começarem a atacar, mas você precisa reservar 30 de Magia.
+21|DoubleRewardBoon|Reflexo Gêmeo|Poseidon|Sempre que você pegar uma recompensa que não seja bênção, Martelo de Dédalo ou recurso raro, há chance de surgir uma cópia.
+22|PoseidonStatusBoon|Correnteza Implacável|Poseidon|Os efeitos de onda de Poseidon também aplicam Marejado, e o dano de Marejado é maior.
+23|PoseidonExCastBoon|Jorro da Nascente|Poseidon|Sua Conjuração Ω tem mais poder e empurra os inimigos para trás.
+24|OmegaPoseidonProjectileBoon|Mar Revolto|Poseidon|Seus movimentos Ω também lançam uma onda à frente, que causa dano e empurra inimigos, mas custam +5 de Magia.
+25|ElementalHealthBoon|Rios ao Mar|Poseidon|Para cada elemento de Água que você tiver, ganhe vida máxima.
+26|AmplifyConeBoon|Vagalhão|Poseidon|Os efeitos de onda de Poseidon ficam maiores e causam mais dano aos Guardiões.
+27|MoneyDamageBoon|Efeito Cascata|Poseidon|Os efeitos de Divisor de Águas e Mar Revolto têm chance de ocorrer 2 vezes.
+28|GoodStuffBoon|Seleção Natural|Poseidon|Receba imediatamente vários níveis, distribuídos igualmente entre todas as bênçãos da coluna mais à esquerda.
+29|PoseidonSplashSprintBoon|Bola de Praia|Poseidon|Sua corrida forma uma bola d'água atrás de você, que é lançada para a frente quando você para.
+30|AllCloseBoon|Refúgio de Férias|Poseidon|Inimigos próximos causam menos dano a você. As bênçãos de Afrodite consideram todos os inimigos como próximos.
+31|SteamBoon|Vapor Escaldante|Poseidon|Inimigos Marejados que sofrerem dano de fogo de Héstia são envolvidos por vapor.
+32|MassiveCastBoon|Abalo Total|Poseidon|Todos os efeitos de bênçãos com tempo de recarga ficam prontos mais rápido.
+33|DoubleSplashBoon|Mar de Sangue|Poseidon|Os efeitos de onda de Poseidon têm chance de acertar 2 vezes (e ganham a cor do Estige).
+34|CastNovaBoon|Vento Polar|Deméter|Sua Conjuração também cria um ciclone ao redor da área-alvo.
+35|PlantHealthBoon|Vitalidade Plena|Deméter|Sempre que você coletar recursos em um local, recupere um pouco de vida. Receba imediatamente 1 Semente misteriosa.
+36|BoonGrowthBoon|Crescimento Viçoso|Deméter|A cada certo número de combates concluídos, uma bênção aleatória sua aumenta de raridade.
+37|ReserveManaHitShieldBoon|Rainha do Gelo|Deméter|Em cada local, ganhe um escudo que bloqueia 1 instância de dano, mas você precisa reservar Magia.
+38|SlowExAttackBoon|Cortar pela Raiz|Deméter|Seus Ataques Ω causam mais dano, mas custam +10 de Magia.
+39|CastAttachBoon|Em Prontidão|Deméter|Sua Conjuração Ω causa dano extra, que é dobrado se você estiver dentro dela.
+40|RootDurationBoon|Conservação a Frio|Deméter|Seu Congelamento dura mais.
+41|ElementalDamageCapBoon|Frieza Glacial|Deméter|Se você tiver pelo menos 6 elementos de Água, sempre que for sofrer 20 de dano ou mais, esse dano é reduzido.
+42|InstantRootKill|Colheita de Inverno|Deméter|Inimigos Congelados se despedaçam e morrem ao chegar a 10% de vida, causando dano em área.
+43|KeepsakeLevelBoon|Tesouro de Família|Deméter|Nesta noite, sua lembrança fica mais poderosa (se possível).
+44|StormSpawnBoon|Ciclone Tropical|Deméter|Enquanto você estiver em um ciclone, dispare uma lâmina de vento em direção aleatória a cada 0,3 segundo.
+45|MaxHealthDamageBoon|Banquete Farto|Deméter|Quanto maior sua vida máxima, maior o dano da sua arma.
+46|BurnConsumeBoon|Chama Gélida|Deméter|Sempre que você Congelar um inimigo com Queimadura, a Queimadura se converte em dano imediato.
+47|ClearRootBoon|Quebra-Gelo|Deméter|Os efeitos de Explosão de Hefesto causam mais dano a inimigos Congelados.
+48|SelfCastBoon|Círculo Mortal|Deméter|Sua Conjuração Ω fica mais poderosa e segue você desde o momento em que começa a canalizá-la.
+49|ApolloRetaliateBoon|Punição Ofuscante|Apolo|Ao sofrer dano, cause automaticamente dano e Ofuscamento a todos os inimigos próximos.
+50|PerfectDamageBonusBoon|Perfeição Impecável|Apolo|Você causa mais dano até ser atingido. Se passar 15 segundos sem sofrer dano, o efeito é reativado.
+51|BlindChanceBoon|Sem Trégua|Apolo|Seus ataques têm chance de aplicar Ofuscamento.
+52|ApolloBlindBoon|Espinho nas Costas|Apolo|Inimigos Ofuscados sofrem mais dano quando atingidos pelas costas.
+53|ApolloExCastBoon|Clarão Deslumbrante|Apolo|Depois que sua Conjuração Ω se dissipa, ela causa dano frequente na área por 2 segundos.
+54|ApolloCastAreaBoon|Supernova|Apolo|Sua Conjuração cresce continuamente até se dissipar.
+55|DoubleStrikeChanceBoon|Florada Dupla|Apolo|Seu Ataque básico tem chance de acertar 2 vezes.
+56|ElementalRallyBoon|Ardor Sincero|Apolo|Se você tiver pelo menos 3 elementos de Fogo, sempre que sofrer dano, recupere parte da vida aos poucos.
+57|DoubleExManaBoon|Talento Transbordante|Apolo|Seu Ataque Ω e seu Especial Ω ocorrem 2 vezes, mas consomem mais Magia.
+58|RaiseDeadBoon|Mudança de Lado|Apolo|Em cada combate, o primeiro inimigo que você eliminar revive para lutar por você.
+59|ManaBurstCountBoon|Alto-Astral|Apolo|Sempre que você criar projéteis Desilusão, crie uma quantidade maior.
+60|CoverRegenerationBoon|Brisa Morna|Apolo|Sempre que sua Esquiva ou seu Ofuscamento fizer um inimigo errar, recupere um pouco de vida.
+61|BlindClearBoon|Golpe Revigorante|Apolo|Os efeitos de Explosão de Hefesto removem o Ofuscamento e causam mais dano ao removê-lo.
+62|DoubleSwordBoon|Chuva de Lâminas|Apolo|As espadas cadentes de Ares caem 1 vez a mais e causam dano em uma área maior.
+63|HighHealthOffenseBoon|Capricho Desmedido|Afrodite|Você causa mais dano. Com 80% de vida ou mais, o efeito é dobrado.
+64|HealthRewardBonusBoon|Alma Leve|Afrodite|Sua vida máxima e sua Magia máxima recebem um bônus (afeta todos os aumentos obtidos nesta noite).
+65|DoorHealToFullBoon|Plena Satisfação|Afrodite|Sempre que você sair de um local, se sua vida não estiver muito baixa, recupere 100% da vida.
+66|WeakPotencyBoon|Coração Balançado|Afrodite|Seu efeito de Fraqueza fica mais forte.
+67|WeakVulnerabilityBoon|Rendidos aos Seus Pés|Afrodite|Inimigos sob Fraqueza sofrem mais dano.
+68|ManaBurstBoon|Coração Partido|Afrodite|A cada 40 de Magia usada, crie um projétil Desilusão.
+69|FocusRawDamageBoon|Caidinho de Amor|Afrodite|Seus ataques ganham poder extra, mas você precisa reservar 20 de Magia.
+70|ElementalDodgeBoon|Leve como o Vento|Afrodite|Para cada elemento de Ar que você tiver, ganhe chance de Esquiva.
+71|RandomStatusBoon|Cabeça nas Nuvens|Afrodite|Sempre que você aplicar Fraqueza, aplique também uma maldição aleatória de outro deus do Olimpo.
+72|CharmCrowdBoon|Enfeitiçados|Afrodite|Sempre que houver mais de um inimigo no combate, aplique Encanto automaticamente em 1 deles.
+73|BurnRefreshBoon|Desejo Ardente|Afrodite|O acúmulo de Queimadura não diminui ao causar dano a inimigos sob Fraqueza.
+74|SlamManaBurstBoon|Ritmo do Coração|Afrodite|Os efeitos de Explosão de Hefesto também criam um projétil Desilusão.
+75|BloodManaBurstBoon|Prazeres da Carne|Afrodite|Sempre que você coletar uma gota de sangue, há chance de criar um projétil Desilusão.
+76|MassiveDamageBoon|Erupção Violenta|Hefesto|Os efeitos de Explosão de Hefesto causam mais dano e têm área 50% maior.
+77|AntiArmorBoon|Toque Derretedor|Hefesto|Seu Ataque e seu Especial causam mais dano a armaduras.
+78|HeavyArmorBoon|Metal Pesado|Hefesto|Sua arma causa dano extra igual a 20% da armadura. Receba um pouco de armadura imediatamente.
+79|ArmorBoon|Escudo da Confiança|Hefesto|Em cada local, ganhe armadura temporária, mas você precisa reservar 30 de Magia.
+80|EncounterStartDefenseBuffBoon|Sistema de Segurança|Hefesto|No início de cada combate, ganhe armadura por 7 segundos.
+81|ManaToHealthBoon|Vigor Arcano|Hefesto|Ganhe vida máxima extra com base na sua Magia máxima.
+82|MassiveKnockupBoon|Jorro de Lava|Hefesto|Os efeitos de Explosão de Hefesto também aplicam Derretimento aos inimigos.
+83|ElementalDamageBoon|Firme como Ferro|Hefesto|Para cada elemento de Terra que você tiver, o Ataque básico e o Especial básico causam mais dano.
+84|WeaponUpgradeBoon|Serviço Premium|Hefesto|O aspecto da sua arma Noturna fica mais poderoso.
+85|ManaShieldBoon|Bravura Inabalável|Hefesto|Gaste Magia automaticamente para absorver qualquer dano, até 30% de cada golpe.
+86|DoubleMassiveAttackBoon|Ferro em Brasa|Hefesto|Se você usar a Explosão de Hefesto assim que ela recarregar, o efeito é ativado 2 vezes.
+87|RapidSwordBoon|Último Prego|Hefesto|As espadas cadentes de Ares caem imediatamente e causam mais dano.
+88|DamageShareRetaliateBoon|Família Numerosa|Hera|Quanto mais bênçãos de um deus do Olimpo você tiver, maior o dano dos efeitos especiais dele.
+89|LinkedDeathDamageBoon|Juntos na Vida e na Morte|Hera|Sempre que um inimigo sob Vínculo morrer, cause dano a todos os outros inimigos sob Vínculo.
+90|BoonDecayBoon|Lua de Mel|Hera|1 bênção aleatória sua passa a ter raridade Heroica e ganha níveis.
+91|DamageSharePotencyBoon|Desgraça em Família|Hera|Seu efeito de Vínculo causa mais dano e dura +5 segundos.
+92|SpawnCastDamageBoon|Há para Todos|Hera|Sua Conjuração causa dano a todos os inimigos que entrarem no combate, onde quer que estejam.
+93|CommonGlobalDamageBoon|Acima do Comum|Hera|Se você não tiver outras bênçãos de raridade Comum, cause mais dano.
+94|OmegaHeraProjectileBoon|Divisor de Águas|Hera|Seus movimentos Ω também criam uma fenda que causa dano a inimigos em linha, mas consomem +15 de Magia.
+95|ElementalRarityUpgradeBoon|Orgulho de Rainha|Hera|Se você tiver 2 de cada um dos 4 elementos, todas as bênçãos Comuns aumentam de raridade.
+96|AllElementalBoon|Reunião de Família|Hera|Ganhe os elementos Terra, Água, Ar e Fogo, e receba 1 bênção de Infusão para cada tipo de elemento.
+97|SuperSacrificeBoonHera|Sacrificar o Rei|Hera|Abra mão de todas as suas bênçãos de Zeus. Cada uma sacrificada aumenta o nível de todas as suas bênçãos de Hera.
+98|ManaRestoreDamageBoon|Aura Flamejante|Hera|Sempre que você recuperar Magia em combate, cause dano a todos os inimigos sob Vínculo.
+99|BloodRetentionBoon|Linhagem de Sangue|Hera|Sempre que você sair de um local, mantenha parte dos bônus das gotas de sangue.
+100|OmegaZeroBurnBoon|Pavio Curto|Héstia|Na primeira vez que você aplicar Queimadura a um inimigo, a quantidade aplicada é maior.
+101|CastProjectileBoon|Brasas Ardentes|Héstia|Segure a Conjuração para mirar e lançar uma bola de fogo; ela explode ao contato e forma a Conjuração no local.
+102|FireballManaSpecialBoon|Meteoro Incendiário|Héstia|Seu Especial Ω dispara uma bola de fogo adicional, mas consome +10 de Magia.
+103|BurnExplodeBoon|Fogo Alto|Héstia|Inimigos explodem ao morrer, causando dano aos inimigos ao redor.
+104|BurnArmorBoon|Batata Quente|Héstia|Você ganha chance de Esquiva; contra inimigos com Queimadura, o efeito é dobrado.
+105|BurnStackBoon|Ardendo por Dentro|Héstia|Sua Queimadura causa dano mais rápido.
+106|AloneDamageBoon|Chama Solitária|Héstia|Você causa mais dano a inimigos sem aliados por perto.
+107|ElementalBaseDamageBoon|Fúria Incandescente|Héstia|Para cada elemento de Fogo que você tiver, o Ataque e o Especial ganham poder.
+108|BurnSprintBoon|Barreira de Fogo|Héstia|Sua Conjuração destrói muitos ataques à distância dos inimigos e aplica Queimadura a quem os lançou.
+109|FireballRendBoon|Queimadura de Quarto Grau|Héstia|As bolas de fogo de Héstia podem aplicar Ferida e têm mais poder.
+110|AresExCastBoon|Moedor de Carne|Ares|Sua Conjuração Ω também cria um redemoinho de lâminas na área-alvo.
+111|RendBloodDropBoon|Campo Ensanguentado|Ares|Sempre que você aplicar Ferida ou coletar uma gota de sangue, crie uma espada cadente sobre um inimigo próximo.
+112|AresStatusDoubleDamageBoon|Golpe Devastador|Ares|Inimigos com Ferida podem sofrer 200% de dano ao serem atingidos.
+113|BloodDropRevengeBoon|De Coração Aberto|Ares|Sempre que você sofrer dano ou um inimigo morrer, gotas de sangue espirram, com chance de o efeito ocorrer duas vezes.
+114|MissingHealthCritBoon|Tudo ou Nada|Ares|Ganhe chance de causar 200% de dano; quanto mais vida estiver faltando, maior a chance.
+115|LowHealthLifestealBoon|Batalha Sangrenta|Ares|Com menos de 40 de vida, o Ataque e o Especial recuperam vida.
+116|OmegaDelayedDamageBoon|Espada de Dâmocles|Ares|Seus movimentos Ω também geram uma espada cadente sobre cada inimigo atingido, mas consomem +5 de Magia.
+117|ElementalOlympianDamageBoon|Perfeição de Jade|Ares|Se você tiver pelo menos 8 elementos de Terra, o dano de qualquer efeito especial de um deus do Olimpo fica mais forte.
+118|DoubleBloodDropBoon|Gosto por Sangue|Ares|Suas Feridas têm mais poder, e as gotas de sangue espirradas são atraídas automaticamente até você.
+119|HermesWeaponBoon|Mãos Ágeis|Hermes|Seu Ataque básico, seu Especial básico e sua Conjuração básica ficam mais rápidos.
+120|HermesSpecialBoon|Mente Ágil|Hermes|Seus movimentos Ω ficam mais rápidos.
+121|HermesCastDiscountBoon|Linha de Frente|Hermes|Você canaliza a Conjuração Ω mais rápido, e ela causa dano mais rápido e também se dissipa mais depressa.
+122|SprintShieldBoon|Avanço Implacável|Hermes|Sua corrida fica 15% mais rápida e gera uma barreira que bloqueia uma ou mais instâncias de dano.
+123|SorcerySpeedBoon|Passos Leves|Hermes|Você pode usar a arrancada com mais frequência.
+124|DodgeChanceBoon|Fugir é o Melhor Plano|Hermes|Sua chance de Esquiva e velocidade de movimento aumentam conforme a quantidade de bênçãos que você tem.
+125|SlowProjectileBoon|Vulto Fantasma|Hermes|Os ataques à distância da maioria dos inimigos ficam mais lentos.
+126|MoneyMultiplierBoon|Achado na Estrada|Hermes|O Ouro que você obtém vale mais. Receba 100 de Ouro imediatamente (o bônus também se aplica)!
+127|TimedKillBuffBoon|Um a Cada Dez Passos|Hermes|Sempre que você eliminar um inimigo, sua arma causa mais dano pelos próximos 45 segundos.
+128|RestockBoon|Oferta de Viagem|Hermes|Sua primeira compra em cada local custa menos Ouro, e o item é reposto imediatamente.
+129|LuckyBoon|Estrela da Sorte|Hermes|Seus efeitos baseados em probabilidade têm mais chance de ativar (exceto Esquiva e Ofuscamento).
+130|ElementalUnifiedBoon|Por Dentro e por Fora|Hermes|Se você tiver pelo menos 8 de Terra, 8 de Água, 8 de Ar ou 8 de Fogo, cause mais dano.
+131|TimeStopLastStandBoon|Livramento|Hermes|Sempre que você for sofrer dano, perca Ouro no lugar (só perde vida quando o Ouro acabar).
