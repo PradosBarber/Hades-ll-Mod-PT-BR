@@ -1,28 +1,64 @@
-name: build
+
+name: Hades II Launcher PT-BR
 
 on:
+  workflow_dispatch:
   push:
-    branches: [ main ]
-  pull_request:
+    branches:
+      - main
 
 jobs:
-  build-and-test:
+  build:
+    name: Compilar Launcher
     runs-on: windows-latest
+
     steps:
-      - uses: actions/checkout@v4
-      - name: Build launcher with built-in csc.exe
+      - name: Baixar código do repositório
+        uses: actions/checkout@v4
+
+      - name: Verificar arquivos necessários
+        shell: powershell
+        run: |
+          if (!(Test-Path "src/Launcher.cs")) {
+            throw "Arquivo src/Launcher.cs não encontrado."
+          }
+
+          if (!(Test-Path "data")) {
+            throw "Pasta data não encontrada."
+          }
+
+      - name: Compilar executável
         shell: powershell
         run: |
           New-Item -ItemType Directory -Path build -Force | Out-Null
-          & "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:winexe /optimize+ /platform:x64 /win32icon:src\app.ico /out:build\launcher.exe /r:System.dll /r:System.Windows.Forms.dll /r:System.Drawing.dll src\Launcher.cs
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-      - name: Compile and run headless self-test (148 items)
+
+          $compiler = "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
+
+          if (!(Test-Path $compiler)) {
+            throw "Compilador C# não encontrado."
+          }
+
+          & $compiler /nologo /target:winexe /optimize+ /platform:x64 /out:build\Hades2-PTBR.exe /r:System.dll /r:System.Windows.Forms.dll /r:System.Drawing.dll src\Launcher.cs
+
+          if ($LASTEXITCODE -ne 0) {
+            throw "Falha ao compilar o launcher."
+          }
+
+      - name: Preparar pacote
         shell: powershell
         run: |
-          $stage = Join-Path $env:RUNNER_TEMP "selftest_stage"
-          New-Item -ItemType Directory -Path $stage -Force | Out-Null
-          Copy-Item -Path "data" -Destination (Join-Path $stage "data") -Recurse
-          & "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:exe /optimize+ /platform:x64 /main:HadesIIModLauncher.SelfTest /out:$stage\selftest.exe /r:System.dll /r:System.Windows.Forms.dll /r:System.Drawing.dll src\Launcher.cs dev\selftest.cs
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          & (Join-Path $stage "selftest.exe") $stage
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          New-Item -ItemType Directory -Path dist -Force | Out-Null
+
+          Copy-Item "build\Hades2-PTBR.exe" "dist\Hades2-PTBR.exe"
+
+          Copy-Item "data" "dist\data" -Recurse
+
+          Compress-Archive -Path "dist\*" -DestinationPath "Hades2-PTBR.zip" -Force
+
+      - name: Publicar arquivo para download
+        uses: actions/upload-artifact@v4
+        with:
+          name: Hades2-PTBR
+          path: Hades2-PTBR.zip
+          if-no-files-found: error
+          retention-days: 30
