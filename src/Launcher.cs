@@ -253,8 +253,6 @@ namespace HadesIIModLauncher
         static void Main()
         {
             ExeDir = AppDomain.CurrentDomain.BaseDirectory.TrimEnd('\\');
-            GameRoot = Path.GetFullPath(Path.Combine(ExeDir, ".."));
-            ScriptsDir = Path.Combine(GameRoot, @"Content\Scripts");
             ModdedDir = Path.Combine(ExeDir, @"data\modded");
             VanillaDir = Path.Combine(ExeDir, @"backups\vanilla");
             CfgPath = Path.Combine(ExeDir, "launcher.cfg");
@@ -263,7 +261,79 @@ namespace HadesIIModLauncher
 
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
+            if (!LoadGamePath()) return;
             Application.Run(new MainForm());
+        }
+
+        // ===== Caminho personalizado do jogo =====
+        public static string GameExe;
+
+        private static string GamePathFile
+        {
+            get { return Path.Combine(ExeDir, "gamepath.txt"); }
+        }
+
+        // Ordem: caminho salvo -> pasta acima do launcher (padrão antigo) -> perguntar
+        private static bool LoadGamePath()
+        {
+            try
+            {
+                if (File.Exists(GamePathFile) && SetGameExe(File.ReadAllText(GamePathFile, Encoding.UTF8).Trim()))
+                    return true;
+            }
+            catch { }
+            if (SetGameExe(Path.Combine(ExeDir, @"..\Release\Hades2.exe"))) return true;
+            return ChooseGameExe(null);
+        }
+
+        private static bool SetGameExe(string exe)
+        {
+            try
+            {
+                if (string.IsNullOrEmpty(exe) || !File.Exists(exe)) return false;
+                exe = Path.GetFullPath(exe);
+                if (!string.Equals(Path.GetFileName(exe), "Hades2.exe", StringComparison.OrdinalIgnoreCase)) return false;
+                DirectoryInfo root = Directory.GetParent(Path.GetDirectoryName(exe));
+                if (root == null) return false;
+                string scripts = Path.Combine(root.FullName, @"Content\Scripts");
+                if (!Directory.Exists(scripts)) return false;
+                GameExe = exe;
+                GameRoot = root.FullName;
+                ScriptsDir = scripts;
+                InvalidateModdedCache();
+                return true;
+            }
+            catch { return false; }
+        }
+
+        public static bool ChooseGameExe(IWin32Window owner)
+        {
+            while (true)
+            {
+                using (var dlg = new OpenFileDialog())
+                {
+                    dlg.Title = "Selecione o Hades2.exe (dentro da pasta Release do jogo)";
+                    dlg.Filter = "Hades2.exe|Hades2.exe";
+                    dlg.CheckFileExists = true;
+                    if (dlg.ShowDialog(owner) != DialogResult.OK) return false;
+                    if (SetGameExe(dlg.FileName))
+                    {
+                        try { File.WriteAllText(GamePathFile, GameExe, new UTF8Encoding(false)); }
+                        catch (Exception ex) { MessageBox.Show(owner, "Não foi possível salvar o caminho: " + ex.Message, AppName); }
+                        return true;
+                    }
+                }
+                MessageBox.Show(owner, "Pasta inválida. O Hades2.exe precisa estar em Release, ao lado da pasta Content\\Scripts.", AppName);
+            }
+        }
+
+        // MODLive.lua fica junto do launcher e também dentro do jogo (onde o mod espera encontrá-lo)
+        public static string[] LiveConfigPaths()
+        {
+            string local = Path.Combine(ExeDir, "MODLive.lua");
+            string inGame = Path.Combine(GameRoot, @"HadesModLauncher\MODLive.lua");
+            if (string.Equals(local, inGame, StringComparison.OrdinalIgnoreCase)) return new string[] { local };
+            return new string[] { local, inGame };
         }
 
         public static bool IsGameRunning()
@@ -3752,6 +3822,19 @@ namespace HadesIIModLauncher
             bNone.Font = Ui.Sans(9F);
             bNone.Click += (s, e) => SetCurrentViewChecked(false);
 
+            var bPath = MakeStone("Escolher pasta do jogo", sx, 668, sw, 34, false);
+            bPath.Click += (s, e) =>
+            {
+                if (Program.IsGameRunning())
+                {
+                    MessageBox.Show(this, "O jogo está em execução. Feche-o primeiro.", Program.AppName);
+                    return;
+                }
+                if (!Program.ChooseGameExe(this)) return;
+                Log("Jogo selecionado: " + Program.GameExe);
+                RefreshMode();
+            };
+
             var bVanilla = MakeStone("Restaurar arquivos originais", sx, 622, sw, 34, false);
             bVanilla.Danger = true;
             bVanilla.Click += (s, e) => DoRestore();
@@ -4074,8 +4157,8 @@ namespace HadesIIModLauncher
                 }
                 try
                 {
-                    string live = Path.Combine(Program.ExeDir, "MODLive.lua");
-                    if (File.Exists(live)) File.Delete(live);
+                    foreach (string live in Program.LiveConfigPaths())
+                        if (File.Exists(live)) File.Delete(live);
                 }
                 catch { }
                 Log("已Restaurar arquivos originais " + n + " 个。游戏文件回到未改动状态。");
@@ -4235,7 +4318,6 @@ namespace HadesIIModLauncher
         // 不用合成按键是因为本游戏忽略一切注入输入（实测 SendInput 对普通窗口有效、对游戏无效）。
         private void WriteLiveConfig(Dictionary<string, string> desired)
         {
-            string path = Path.Combine(Program.ExeDir, "MODLive.lua");
             var sb = new StringBuilder();
             sb.AppendLine("-- 实时配置：由启动器自动生成，请勿手动修改");
             sb.AppendLine("return {");
@@ -4260,16 +4342,20 @@ namespace HadesIIModLauncher
             }
             sb.AppendLine("}");
 
-            string tmp = path + ".tmp";
-            File.WriteAllText(tmp, sb.ToString(), new UTF8Encoding(false));
-            if (File.Exists(path))
+            foreach (string target in Program.LiveConfigPaths())
             {
-                try { File.Replace(tmp, path, null); }
-                catch { File.Copy(tmp, path, true); File.Delete(tmp); }
-            }
-            else
-            {
-                File.Move(tmp, path);
+                Directory.CreateDirectory(Path.GetDirectoryName(target));
+                string tmp = target + ".tmp";
+                File.WriteAllText(tmp, sb.ToString(), new UTF8Encoding(false));
+                if (File.Exists(target))
+                {
+                    try { File.Replace(tmp, target, null); }
+                    catch { File.Copy(tmp, target, true); File.Delete(tmp); }
+                }
+                else
+                {
+                    File.Move(tmp, target);
+                }
             }
         }
 
@@ -4375,7 +4461,7 @@ namespace HadesIIModLauncher
 
         private void LaunchGame()
         {
-            string exe = Path.Combine(Program.GameRoot, @"Release\Hades2.exe");
+            string exe = Program.GameExe;
             if (!File.Exists(exe))
             {
                 MessageBox.Show(this, "Executável do jogo não encontrado:" + exe, Program.AppName);
